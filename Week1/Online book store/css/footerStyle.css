@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #eadcc8;
+    color: #7a6555;
+    font-family: "Ubuntu Mono", monospace;
+    font-size: 12px;
+}
+footer { text-align: center; }
+footer span { padding: 0 7px; color: #b19b82; }

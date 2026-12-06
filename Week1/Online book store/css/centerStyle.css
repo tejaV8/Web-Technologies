@@ -1,0 +1,36 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f3ede2;
+    color: #2c1e16;
+    font-family: "Ubuntu Mono", monospace;
+    text-align: center;
+}
+.welcome-card {
+    width: 80%;
+    max-width: 650px;
+    padding: 42px 25px;
+    background: #fffdf9;
+    border: 1px solid #d5c7b4;
+    border-radius: 6px;
+}
+.eyebrow { margin: 0 0 8px; color: #8b4513; letter-spacing: 2px; font-size: 13px; }
+.welcome-card h1 { margin: 0 0 12px; color: #4a2c18; font-size: 34px; }
+.welcome-card h2 { margin: 0 0 20px; color: #6f3716; font-size: 19px; }
+.welcome-card p { color: #7a6555; line-height: 1.6; font-size: 14px; }
+.primary-link {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 18px;
+    background: #6f3716;
+    color: #fffdf9;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.primary-link:hover { background: #54280e; }

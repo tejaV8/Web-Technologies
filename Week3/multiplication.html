@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Multiplication Table Generator</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          sans-serif;
+        max-width: 440px;
+        margin: 48px auto;
+        padding: 0 16px;
+        background-color: #f8fafc;
+        color: #1e293b;
+      }
+      h1 {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+      }
+      .form-row {
+        margin-bottom: 14px;
+      }
+      label {
+        display: block;
+        margin-bottom: 6px;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #334155;
+      }
+      input {
+        width: 100%;
+        padding: 10px 12px;
+        border: 1px solid #cbd5e1;
+        border-radius: 6px;
+        font-size: 1rem;
+        box-sizing: border-box;
+        background: #fff;
+      }
+      input:focus {
+        outline: none;
+        border-color: #2563eb;
+      }
+      button {
+        padding: 10px 18px;
+        background-color: #2563eb;
+        color: #fff;
+        border: none;
+        border-radius: 6px;
+        font-size: 0.95rem;
+        font-weight: 600;
+        cursor: pointer;
+      }
+      button:hover {
+        background-color: #1d4ed8;
+      }
+      #output table {
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+        margin-top: 24px;
+        background: #ffffff;
+        border: 1px solid #d1def0;
+        border-radius: 10px;
+        overflow: hidden;
+        font-variant-numeric: tabular-nums;
+      }
+      #output th {
+        background-color: #0f172a;
+        color: #f8fafc;
+        font-size: 0.78rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 11px 16px;
+        text-align: left;
+      }
+      #output th:last-child,
+      #output td:last-child {
+        text-align: right;
+      }
+      #output td {
+        padding: 10px 16px;
+        border-top: 1px solid #f1f5f9;
+        font-size: 0.95rem;
+        color: #334155;
+      }
+      #output td:last-child {
+        font-weight: 600;
+        color: #0f172a;
+      }
+      #output tbody tr:hover td {
+        background-color: #eff6ff;
+      }
+      .error {
+        color: #dc2626;
+        margin-top: 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Multiplication Table</h1>
+
+    <form id="tableForm" onsubmit="return generateTable(event);">
+      <div class="form-row">
+        <label for="numberInput">Number</label>
+        <input
+          type="number"
+          id="numberInput"
+          required
+          placeholder="Enter a multipler"
+        />
+      </div>
+
+      <div class="form-row">
+        <label for="limitInput">How many multiples</label>
+        <input
+          type="number"
+          id="limitInput"
+          required
+          placeholder="Enter a multiplet"
+        />
+      </div>
+
+      <button type="submit">Generate Table</button>
+    </form>
+
+    <div id="message" class="error" role="alert"></div>
+    <div id="output"></div>
+
+    <script>
+      function generateTable(event) {
+        event.preventDefault(); // Prevent page reload on submit
+
+        const num = Number(document.getElementById("numberInput").value);
+        const multiplier = Number(document.getElementById("limitInput").value);
+
+        let rows = "";
+        for (let i = 1; i <= multiplier; i++) {
+          rows += `<tr><td>${num} x ${i}</td><td>${num * i}</td></tr>`;
+        }
+
+        document.getElementById("output").innerHTML = `
+          <table>
+            <thead>
+              <tr>
+                <th>Expression</th>
+                <th>Result</th>
+              </tr>
+            </thead>
+            <tbody>${rows}</tbody>
+          </table>
+        `;
+
+        return false;
+      }
+    </script>
+  </body>
+</html>

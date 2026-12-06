@@ -1,0 +1,70 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #f3ede2;
+    color: #2c1e16;
+    font-family: "Ubuntu Mono", monospace;
+}
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+}
+.registration-form {
+    width: 100%;
+    max-width: 500px;
+    padding: 30px;
+    background: #fffdf9;
+    border: 1px solid #d5c7b4;
+    border-radius: 6px;
+}
+.form-header { margin-bottom: 24px; text-align: center; }
+.form-header h1 { margin: 0 0 7px; color: #4a2c18; font-size: 27px; }
+.form-header p { margin: 0; color: #7a6555; font-size: 13px; }
+.form-group { margin-bottom: 16px; }
+.form-group label, .gender-group legend {
+    display: block;
+    margin-bottom: 7px;
+    color: #4a2c18;
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #d5c7b4;
+    border-radius: 4px;
+    background: #fff;
+    color: #2c1e16;
+    font: inherit;
+    font-size: 13px;
+}
+.gender-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 4px 0 20px;
+    padding: 0;
+    border: 0;
+}
+.gender-group legend { width: 100%; }
+.gender-group label { color: #7a6555; font-size: 13px; }
+.gender-group input { accent-color: #8b4513; }
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 4px;
+    background: #6f3716;
+    color: #fffdf9;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submit-btn:hover { background: #54280e; }
+.form-switch { margin: 18px 0 0; text-align: center; color: #7a6555; font-size: 13px; }
+.form-switch a { color: #8b4513; font-weight: bold; }
+.login-form { max-width: 500px; }

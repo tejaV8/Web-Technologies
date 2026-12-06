@@ -1,0 +1,53 @@
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 22px;
+    background-color: #f3ede2;
+    color: #2c1e16;
+    font-family: "Ubuntu Mono", monospace;
+}
+.catalogue { max-width: 1100px; margin: 0 auto; }
+.catalogue > h1 { margin: 0 0 5px; color: #4a2c18; font-size: 27px; }
+.intro { margin: 0 0 22px; color: #7a6555; font-size: 14px; }
+.department { margin: 24px 0 30px; }
+.department h2 {
+    margin: 0 0 12px;
+    padding-bottom: 7px;
+    color: #6f3716;
+    font-size: 18px;
+    border-bottom: 1px solid #d5c7b4;
+}
+.book-container { display: flex; flex-wrap: wrap; gap: 12px; }
+.book-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 245px;
+    min-height: 82px;
+    padding: 8px;
+    background-color: #fffdf9;
+    border: 1px solid #e6dccb;
+    border-radius: 5px;
+}
+.book-card img {
+    flex: 0 0 45px;
+    width: 45px;
+    height: 62px;
+    object-fit: contain;
+    background-color: #f3ede2;
+}
+.book-info { min-width: 0; }
+.book-card h3 { margin: 0 0 5px; color: #4a2c18; font-size: 13px; line-height: 1.25; }
+.book-card p { margin: 0 0 4px; color: #7a6555; font-size: 11px; }
+.book-card .price { margin: 0; color: #8b4513; font-size: 12px; font-weight: bold; }
+.cart-panel {
+    max-width: 700px;
+    margin: 35px auto;
+    padding: 25px;
+    background: #fffdf9;
+    border: 1px solid #d5c7b4;
+    border-radius: 5px;
+}
+.cart-panel h1 { color: #4a2c18; margin-top: 0; }
+.cart-panel p { color: #7a6555; line-height: 1.6; }
+.cart-link { color: #8b4513; font-weight: bold; }

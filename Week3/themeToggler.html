@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theme Toggler</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #f8fafc;
+      color: #1e293b;
+      transition: background-color 0.35s ease, color 0.35s ease;
+    }
+
+    button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      font-size: 1rem;
+      font-weight: 600;
+      border: 1px solid #cbd5e1;
+      border-radius: 999px;
+      background-color: #ffffff;
+      color: #1e293b;
+      cursor: pointer;
+      transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+    }
+
+    button:hover {
+      border-color: #2563eb;
+    }
+  </style>
+</head>
+<body>
+  <button id="themeBtn" onclick="toggleTheme()">
+    <span id="themeIcon">&#x263C;</span>
+    <span id="themeText">Light Mode</span>
+  </button>
+
+  <script>
+    function toggleTheme() {
+      if (document.body.style.backgroundColor === "rgb(15, 23, 42)") {
+        document.body.style.backgroundColor = "#f8fafc";
+        document.body.style.color = "#1e293b";
+        document.getElementById("themeIcon").innerHTML = "&#x263C;";
+        document.getElementById("themeText").innerHTML = "Light Mode";
+        document.getElementById("themeBtn").style.backgroundColor = "#ffffff";
+        document.getElementById("themeBtn").style.color = "#1e293b";
+      } else {
+        document.body.style.backgroundColor = "#0f172a";
+        document.body.style.color = "#f8fafc";
+        document.getElementById("themeIcon").innerHTML = "&#x263E;";
+        document.getElementById("themeText").innerHTML = "Dark Mode";
+        document.getElementById("themeBtn").style.backgroundColor = "#1e293b";
+        document.getElementById("themeBtn").style.color = "#f8fafc";
+      }
+    }
+  </script>
+</body>
+</html>
