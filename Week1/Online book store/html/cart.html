@@ -1,45 +1,40 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Shopping Cart</title>
-    <link rel="stylesheet" href="../css/cartStyle.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../css/cartStyle.css" />
+    <script src="../js/cart.js" defer></script>
+  </head>
+  <body>
     <main class="cart-container">
-        <h1>Your Cart</h1>
-
-        <div class="cart-item">
-            <img src="https://placehold.co" alt="Introduction to Algorithms">
-            <div class="details">
-                <h3>Introduction to Algorithms</h3>
-                <p>Comprehensive guide to algorithms and data structures by Thomas H. Cormen.</p>
-                <span class="price">₹850</span>
-            </div>
-        </div>
-
-        <div class="cart-item">
-            <img src="https://placehold.co" alt="Clean Code">
-            <div class="details">
-                <h3>Clean Code</h3>
-                <p>A handbook of agile software craftsmanship by Robert C. Martin.</p>
-                <span class="price">₹550</span>
-            </div>
-        </div>
-
-        <div class="cart-item">
-            <img src="https://placehold.co" alt="Digital Design">
-            <div class="details">
-                <h3>Digital Design</h3>
-                <p>Core principles of digital logic and computer design by M. Morris Mano.</p>
-                <span class="price">₹480</span>
-            </div>
-        </div>
-
-        <div class="checkout-bar">
-            <span class="total">Total: ₹1,880</span>
-            <button class="checkout-btn" onclick="alert('Order Placed!')">Checkout</button>
-        </div>
+      <h1>Your Cart</h1>
+      <p id="empty-cart" class="empty-cart" hidden>
+        Your cart is empty. Browse the catalogue and add a book to get started.
+        <a href="catalogue.html" target="rightFrame">Browse catalogue</a>
+      </p>
+      <div id="cart-table-wrap" class="table-wrap">
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th scope="col">S.No.</th>
+              <th scope="col">Book Image</th>
+              <th scope="col">Title</th>
+              <th scope="col">Author</th>
+              <th scope="col">Price</th>
+              <th scope="col">Qty</th>
+            </tr>
+          </thead>
+          <tbody id="cart-items"></tbody>
+        </table>
+      </div>
+      <div id="checkout-bar" class="checkout-bar">
+        <span class="total">Total: <span id="cart-total">₹0</span></span>
+        <button id="checkout-button" class="checkout-btn" type="button">
+          Checkout
+        </button>
+      </div>
     </main>
-</body>
+  </body>
 </html>

@@ -1,77 +1,293 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
+  <head>
+    <meta charset="UTF-8" />
     <title>Book Catalogue</title>
-    <link rel="stylesheet" href="../css/catalogueStyle.css">
-</head>
-<body>
+    <link rel="stylesheet" href="../css/catalogueStyle.css" />
+  </head>
+  <body>
     <main class="catalogue">
-        <h1>Book Catalogue</h1>
+      <h1>Book Catalogue</h1>
 
-        <section id="cse" class="department">
-            <h2>Computer Science (CSE)</h2>
-            <div class="book-container">
-                <article class="book-card">
-                    <img src="images/c-programming.jpg" alt="The C Programming Language">
-                    <div class="book-info"><h3>The C Programming Language</h3><p>Brian W. Kernighan</p><p class="price">₹450</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/algorithms.jpg" alt="Introduction to Algorithms">
-                    <div class="book-info"><h3>Introduction to Algorithms</h3><p>Thomas H. Cormen</p><p class="price">₹850</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/clean-code.jpg" alt="Clean Code">
-                    <div class="book-info"><h3>Clean Code</h3><p>Robert C. Martin</p><p class="price">₹550</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/effective-java.jpg" alt="Effective Java">
-                    <div class="book-info"><h3>Effective Java</h3><p>Joshua Bloch</p><p class="price">₹620</p></div>
-                </article>
+      <section id="cse" class="department">
+        <h2>Computer Science (CSE)</h2>
+        <div class="book-container">
+          <article class="book-card">
+            <img
+              src="images/c-programming.jpg"
+              alt="The C Programming Language"
+            />
+            <div class="book-info">
+              <h3>The C Programming Language</h3>
+              <p>Brian W. Kernighan</p>
+              <p class="price">₹450</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'The C Programming Language',
+                      'Brian W. Kernighan',
+                      450,
+                      'images/c-programming.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
             </div>
-        </section>
+          </article>
+          <article class="book-card">
+            <img src="images/algorithms.jpg" alt="Introduction to Algorithms" />
+            <div class="book-info">
+              <h3>Introduction to Algorithms</h3>
+              <p>Thomas H. Cormen</p>
+              <p class="price">₹850</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Introduction to Algorithms',
+                      'Thomas H. Cormen',
+                      850,
+                      'images/algorithms.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="book-card">
+            <img src="images/clean-code.jpg" alt="Clean Code" />
+            <div class="book-info">
+              <h3>Clean Code</h3>
+              <p>Robert C. Martin</p>
+              <p class="price">₹550</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Clean Code',
+                      'Robert C. Martin',
+                      550,
+                      'images/clean-code.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+          <article class="book-card">
+            <img src="images/effective-java.jpg" alt="Effective Java" />
+            <div class="book-info">
+              <h3>Effective Java</h3>
+              <p>Joshua Bloch</p>
+              <p class="price">₹620</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Effective Java',
+                      'Joshua Bloch',
+                      620,
+                      'images/effective-java.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <section id="ece" class="department">
-            <h2>Electronics (ECE)</h2>
-            <div class="book-container">
-                <article class="book-card">
-                    <img src="images/digital-design.jpg" alt="Digital Design">
-                    <div class="book-info"><h3>Digital Design</h3><p>M. Morris Mano</p><p class="price">₹480</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/microelectronic-circuits.jpg" alt="Microelectronic Circuits">
-                    <div class="book-info"><h3>Microelectronic Circuits</h3><p>Adel S. Sedra</p><p class="price">₹690</p></div>
-                </article>
+      <section id="ece" class="department">
+        <h2>Electronics (ECE)</h2>
+        <div class="book-container">
+          <article class="book-card">
+            <img src="images/digital-design.jpg" alt="Digital Design" />
+            <div class="book-info">
+              <h3>Digital Design</h3>
+              <p>M. Morris Mano</p>
+              <p class="price">₹480</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Digital Design',
+                      'M. Morris Mano',
+                      480,
+                      'images/digital-design.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
             </div>
-        </section>
+          </article>
+          <article class="book-card">
+            <img
+              src="images/microelectronic-circuits.jpg"
+              alt="Microelectronic Circuits"
+            />
+            <div class="book-info">
+              <h3>Microelectronic Circuits</h3>
+              <p>Adel S. Sedra</p>
+              <p class="price">₹690</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Microelectronic Circuits',
+                      'Adel S. Sedra',
+                      690,
+                      'images/microelectronic-circuits.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <section id="eee" class="department">
-            <h2>Electrical (EEE)</h2>
-            <div class="book-container">
-                <article class="book-card">
-                    <img src="images/electric-circuits.jpg" alt="Fundamentals of Electric Circuits">
-                    <div class="book-info"><h3>Fundamentals of Electric Circuits</h3><p>Charles K. Alexander</p><p class="price">₹590</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/electric-machinery.jpg" alt="Electric Machinery">
-                    <div class="book-info"><h3>Electric Machinery</h3><p>Fitzgerald &amp; Kingsley</p><p class="price">₹590</p></div>
-                </article>
+      <section id="eee" class="department">
+        <h2>Electrical (EEE)</h2>
+        <div class="book-container">
+          <article class="book-card">
+            <img
+              src="images/electric-circuits.jpg"
+              alt="Fundamentals of Electric Circuits"
+            />
+            <div class="book-info">
+              <h3>Fundamentals of Electric Circuits</h3>
+              <p>Charles K. Alexander</p>
+              <p class="price">₹590</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Fundamentals of Electric Circuits',
+                      'Charles K. Alexander',
+                      590,
+                      'images/electric-circuits.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
             </div>
-        </section>
+          </article>
+          <article class="book-card">
+            <img src="images/electric-machinery.jpg" alt="Electric Machinery" />
+            <div class="book-info">
+              <h3>Electric Machinery</h3>
+              <p>Fitzgerald &amp; Kingsley</p>
+              <p class="price">₹590</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Electric Machinery',
+                      'Fitzgerald &amp; Kingsley',
+                      590,
+                      'images/electric-machinery.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
 
-        <section id="civil" class="department">
-            <h2>Civil Engineering (CIVIL)</h2>
-            <div class="book-container">
-                <article class="book-card">
-                    <img src="images/strength-of-materials.jpg" alt="Strength of Materials">
-                    <div class="book-info"><h3>Strength of Materials</h3><p>R. K. Bansal</p><p class="price">₹430</p></div>
-                </article>
-                <article class="book-card">
-                    <img src="images/surveying.jpg" alt="Surveying">
-                    <div class="book-info"><h3>Surveying</h3><p>B. C. Punmia</p><p class="price">₹500</p></div>
-                </article>
+      <section id="civil" class="department">
+        <h2>Civil Engineering (CIVIL)</h2>
+        <div class="book-container">
+          <article class="book-card">
+            <img
+              src="https://covers.openlibrary.org/b/isbn/9788173716814-M.jpg"
+              alt="Strength of Materials"
+            />
+            <div class="book-info">
+              <h3>Strength of Materials</h3>
+              <p>R. K. Bansal</p>
+              <p class="price">₹430</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Strength of Materials',
+                      'R. K. Bansal',
+                      430,
+                      'https://covers.openlibrary.org/b/isbn/9788173716814-M.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
             </div>
-        </section>
+          </article>
+          <article class="book-card">
+            <img
+              src="https://covers.openlibrary.org/b/isbn/9780070144761-M.jpg"
+              alt="Surveying"
+            />
+            <div class="book-info">
+              <h3>Surveying</h3>
+              <p>B. C. Punmia</p>
+              <p class="price">₹500</p>
+              <div class="cart-controls">
+                <button
+                  type="button"
+                  class="add-cart-button"
+                  onclick="
+                    addToCart(
+                      'Surveying',
+                      'B. C. Punmia',
+                      500,
+                      'https://covers.openlibrary.org/b/isbn/9780070144761-M.jpg',
+                    )
+                  "
+                >
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
-</body>
+    <script src="../js/cart.js" defer></script>
+  </body>
 </html>
