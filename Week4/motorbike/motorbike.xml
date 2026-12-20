@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="motorbike.xsl"?>
+<!DOCTYPE catalog SYSTEM "motorbike.dtd">
+<catalog>
+  <motorbike>
+    <make>Honda</make>
+    <model>CB500F</model>
+    <year>2024</year>
+    <color>Matte Black</color>
+    <engine>
+      <engine_number>CB500F-2024-00123</engine_number>
+      <number_of_cylinders>2</number_of_cylinders>
+      <type_of_fuel>Petrol</type_of_fuel>
+    </engine>
+    <chassis_number>JH2CB51G2U5100123</chassis_number>
+    <accessories disc_brake="YES" auto_start="NO" radio="YES" />
+  </motorbike>
+
+  <motorbike>
+    <make>Yamaha</make>
+    <model>MT-07</model>
+    <year>2023</year>
+    <color>Icon Blue</color>
+    <engine>
+      <engine_number>MT07-2023-00456</engine_number>
+      <number_of_cylinders>2</number_of_cylinders>
+      <type_of_fuel>Petrol</type_of_fuel>
+    </engine>
+    <chassis_number>JYARM21E2FA000456</chassis_number>
+    <accessories disc_brake="YES" auto_start="NO" radio="NO" />
+  </motorbike>
+
+  <motorbike>
+    <make>Suzuki</make>
+    <model>GSX-R750</model>
+    <year>2022</year>
+    <color>Metallic Champion Blue</color>
+    <engine>
+      <engine_number>GSXR750-2022-00789</engine_number>
+      <number_of_cylinders>4</number_of_cylinders>
+      <type_of_fuel>Petrol</type_of_fuel>
+    </engine>
+    <chassis_number>JR2K75AA3S0000789</chassis_number>
+    <accessories disc_brake="YES" auto_start="YES" radio="YES" />
+  </motorbike>
+
+  <motorbike>
+    <make>Kawasaki</make>
+    <model>Z900</model>
+    <year>2025</year>
+    <color>Metallic Carbon Gray</color>
+    <engine>
+      <engine_number>Z900-2025-00012</engine_number>
+      <number_of_cylinders>2</number_of_cylinders>
+      <type_of_fuel>Petrol</type_of_fuel>
+    </engine>
+    <chassis_number>JKAZZ900CPG000012</chassis_number>
+    <accessories disc_brake="YES" auto_start="YES" radio="NO" />
+  </motorbike>
+
+
+</catalog>

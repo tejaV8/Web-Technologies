@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?xml-stylesheet type="text/xsl" href="books.xsl"?>
+<!DOCTYPE bookstore SYSTEM "books.dtd">
+
+<bookstore>
+
+  <book>
+    <title>Java Programming</title>
+    <author>James Gosling</author>
+    <isbn>9780134685991</isbn>
+    <publisher>Pearson</publisher>
+    <edition>10th</edition>
+    <price>550</price>
+  </book>
+
+  <book>
+    <title>Python Programming</title>
+    <author>Guido van Rossum</author>
+    <isbn>9780135404676</isbn>
+    <publisher>McGraw Hill</publisher>
+    <edition>3rd</edition>
+    <price>450</price>
+  </book>
+
+  <book>
+    <title>Web Technologies</title>
+    <author>Uttam K. Roy</author>
+    <isbn>9780199457535</isbn>
+    <publisher>Oxford</publisher>
+    <edition>2nd</edition>
+    <price>600</price>
+  </book>
+
+  <book>
+    <title>Database Management Systems</title>
+    <author>Raghu Ramakrishnan</author>
+    <isbn>9780072465631</isbn>
+    <publisher>McGraw Hill</publisher>
+    <edition>3rd</edition>
+    <price>700</price>
+  </book>
+
+</bookstore>
