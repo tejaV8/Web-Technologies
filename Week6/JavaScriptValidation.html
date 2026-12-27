@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>JavaScript Form Validation</title>
+</head>
+
+<body>
+
+  <h2>Form Validation using JavaScript</h2>
+
+  <form onsubmit="return validateForm()">
+
+    Name:
+    <input type="text" id="name">
+    <br><br>
+
+    Email:
+    <input type="text" id="email">
+    <br><br>
+
+    Password:
+    <input type="password" id="password">
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <script>
+    function validateForm() {
+
+      var name = document.getElementById("name").value;
+      var email = document.getElementById("email").value;
+      var password = document.getElementById("password").value;
+
+      if (name == "") {
+        alert("Name is required");
+        return false;
+      }
+
+      if (!email.includes("@")) {
+        alert("Enter a valid email");
+        return false;
+      }
+
+      if (password.length < 6) {
+        alert("Password must contain 6 characters");
+        return false;
+      }
+
+      alert("Form Submitted Successfully!");
+      return true;
+    }
+  </script>
+
+</body>
+
+</html>

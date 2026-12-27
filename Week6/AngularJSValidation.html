@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+
+<head>
+  <title>AngularJS Form Validation</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-controller="myCtrl">
+
+  <h2>Form Validation</h2>
+
+  <form name="myForm" ng-submit="submitForm()" novalidate>
+
+    Name:
+    <input type="text" name="name" ng-model="name" required>
+    <span ng-show="myForm.name.$touched && myForm.name.$invalid">
+      Name is required
+    </span>
+    <br><br>
+
+    Email:
+    <input type="email" name="email" ng-model="email" required>
+    <span ng-show="myForm.email.$touched && myForm.email.$invalid">
+      Enter a valid email
+    </span>
+    <br><br>
+
+    Password:
+    <input type="password" name="password" ng-model="password" ng-minlength="6" required>
+    <span ng-show="myForm.password.$touched && myForm.password.$invalid">
+      Minimum 6 characters required
+    </span>
+    <br><br>
+
+    <button type="submit" ng-disabled="myForm.$invalid">
+      Submit
+    </button>
+
+  </form>
+
+  <h3>{{message}}</h3>
+
+  <script>
+    var app = angular.module("myApp", []);
+
+    app.controller("myCtrl", function ($scope) {
+
+      $scope.submitForm = function () {
+        $scope.message = "Form Submitted Successfully!";
+      };
+
+    });
+  </script>
+
+</body>
+
+</html>

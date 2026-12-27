@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>jQuery Slide Effects</title>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    #panel,
+    #flip {
+      padding: 10px;
+      text-align: center;
+      background-color: lightblue;
+      border: 1px solid blue;
+    }
+
+    #panel {
+      padding: 50px;
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h2>jQuery Slide Effects</h2>
+
+  <button id="down">Slide Down</button>
+  <button id="up">Slide Up</button>
+  <button id="toggle">Slide Toggle</button>
+
+  <br><br>
+
+  <div id="flip">Click to Slide Panel</div>
+  <div id="panel">
+    Welcome to jQuery Sliding Effects!
+  </div>
+
+  <script>
+    $(document).ready(function () {
+
+      $("#down").click(function () {
+        $("#panel").slideDown();
+      });
+
+      $("#up").click(function () {
+        $("#panel").slideUp();
+      });
+
+      $("#toggle").click(function () {
+        $("#panel").slideToggle();
+      });
+
+      $("#flip").click(function () {
+        $("#panel").slideToggle();
+      });
+
+    });
+  </script>
+
+</body>
+
+</html>
