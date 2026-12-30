@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html ng-app="myApp">
+
+<head>
+  <title>Form Validation</title>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-controller="formController">
+
+  <h2>Student Registration Form</h2>
+
+  <form name="studentForm" ng-submit="submitForm()" novalidate>
+
+    Name:
+    <input type="text" name="name" ng-model="student.name" required>
+    <span ng-show="studentForm.name.$touched &&
+                       studentForm.name.$invalid">
+      Name is required
+    </span>
+    <br><br>
+
+    Email:
+    <input type="email" name="email" ng-model="student.email" required>
+    <span ng-show="studentForm.email.$touched &&
+                       studentForm.email.$invalid">
+      Enter a valid email
+    </span>
+    <br><br>
+
+    Password:
+    <input type="password" name="password" ng-model="student.password" ng-minlength="6" required>
+    <span ng-show="studentForm.password.$touched &&
+                       studentForm.password.$invalid">
+      Password must contain at least 6 characters
+    </span>
+    <br><br>
+
+    Age:
+    <input type="number" name="age" ng-model="student.age" min="18" max="60" required>
+    <span ng-show="studentForm.age.$touched &&
+                       studentForm.age.$invalid">
+      Age must be between 18 and 60
+    </span>
+    <br><br>
+
+    <button type="submit">Submit</button>
+
+  </form>
+
+  <h3>{{message}}</h3>
+
+  <script>
+    var app = angular.module("myApp", []);
+
+    app.controller("formController", function ($scope) {
+
+      $scope.student = {};
+
+      $scope.submitForm = function () {
+
+        if ($scope.studentForm.$valid) {
+          $scope.message = "Form Submitted Successfully!";
+        } else {
+          $scope.message = "Please enter valid details!";
+        }
+      };
+
+    });
+  </script>
+
+</body>
+
+</html>
